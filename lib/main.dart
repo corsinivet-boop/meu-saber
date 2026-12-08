@@ -444,7 +444,7 @@ class _PageCanvasState extends State<PageCanvas> {
             }
             if (cur != null) {
               setState(() { widget.page.strokes.add(cur!); cur = null; });
-              widget.onSave();
+              widget.onChanged();
             }
           },
           child: Container(
